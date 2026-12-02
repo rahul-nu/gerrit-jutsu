@@ -80,8 +80,8 @@ fn default_events() -> Vec<String> {
         "reviewer-deleted".to_string(),
         "topic-changed".to_string(),
         "wip-state-changed".to_string(),
-        "private-state-changed".to_string(),
         "vote-deleted".to_string(),
+        "private-state-changed".to_string(),
     ]
 }
 
